@@ -2,8 +2,8 @@
   "name": "myip",
   "version": "1.0.0",
   "devDependencies": {
-    "wrangler": "^4.173.1",
-    "prettier": "3.10.3"
+    "prettier": "3.10.3",
+    "wrangler": "^4.176.0"
   },
   "private": true,
   "scripts": {
